@@ -1,0 +1,14 @@
+{
+  "challenge_module": "TSChallenge",
+  "solution_module": "TSSolution",
+  "theorem_names": [
+    "TSSolution.mainTheorem"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

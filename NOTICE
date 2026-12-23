@@ -1,0 +1,31 @@
+A Lean 4 verification of "A Hilbert space counterexample to the invariant subset problem whose inverse is also a counterexample"
+Copyright 2026 David Walmsley
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+
+The project on which this one depends
+-------------------------------------
+
+This project depends on the Lean project of the first paper, the package InvSubset
+(https://github.com/walmsl1/invariant-subset-not-weakly-mixing-lean), Copyright 2026 David Walmsley,
+Apache License, Version 2.0. Lake fetches it; it is not included here. It contains code adapted from
+anthropics/formal-math (https://github.com/anthropics/formal-math); see its own NOTICE.
+
+
+Code adapted from that project
+------------------------------
+
+Some definitions and proofs of this project are adapted from that project, by the same author and under
+the same license. They were changed for the towers and the exponentials of this paper:
+
+  TwoSided/Tower/Embed.lean, Paths.lean, Finite.lean — most of the definitions and proofs, from
+  InvSubset/IH/Tower/{Basic,Embed}.lean and InvSubset/IH/Cyclic/{Paths,Cyclic}.lean.
+
+  TwoSided/Tower/{Defs,Hat,Cyclic,Hypercyclic}.lean, TwoSided/Common.lean,
+  TwoSided/Basic/{Estimates,Exp}.lean, TwoSided/Construction/{Level,Next,Tower}.lean,
+  TwoSided/Conv/{ExpNil,Level,Step}.lean, TwoSided/Sanity.lean — single definitions, lemmas or parts of proofs, from the files with the corresponding content.
+
+No file of this project contains code adapted from anthropics/formal-math. The structure `NTower` in
+TwoSided/Tower/Defs.lean is similar in form to the structure `Tower` in isp-hilbert-spaces/Minimal/Tower.lean
+of that repository, and has some of the same field names.

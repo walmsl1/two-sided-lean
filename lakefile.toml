@@ -1,0 +1,29 @@
+name = "TwoSided"
+defaultTargets = ["TSStatement", "TSChallenge", "TSSolution", "TwoSided"]
+
+[leanOptions]
+autoImplicit = false
+
+# The Lean project of the first paper. It brings Mathlib, at the revision of its `lake-manifest.json`.
+[[require]]
+name = "InvSubset"
+git = "https://github.com/walmsl1/invariant-subset-not-weakly-mixing-lean"
+rev = "v1.0"
+
+# Trusted: the statement of Theorem 1.1. Imports `Statement` of the first project only.
+[[lean_lib]]
+name = "TSStatement"
+
+# The claimed theorem with `sorry`, for Comparator. Nothing imports this.
+[[lean_lib]]
+name = "TSChallenge"
+
+# The same theorem, proved from the development, for Comparator.
+[[lean_lib]]
+name = "TSSolution"
+
+# The development. The glob builds every module under `TwoSided/`; there is no root import file, so
+# a new file needs no other edit.
+[[lean_lib]]
+name = "TwoSided"
+globs = ["TwoSided.+"]
